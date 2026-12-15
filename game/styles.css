@@ -1,0 +1,23 @@
+/* Twin Lantern Atlas page shell: dark atlas-table backdrop, centred 1280x720 stage */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #10182e; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(1100px 620px at 50% 38%, #24365f 0%, #141f3d 55%, #0b1226 100%);
+  font-family: Georgia, "Times New Roman", serif;
+}
+#stage-wrap { line-height: 0; }
+#game-canvas {
+  width: min(1280px, 100vw);
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 3px #d9a441;
+  outline: none;
+  cursor: crosshair;
+  background: #16223f;
+}
+#game-canvas:focus-visible { box-shadow: 0 24px 70px rgba(0,0,0,.55), 0 0 0 4px #ffd977; }
